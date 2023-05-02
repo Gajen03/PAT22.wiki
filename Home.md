@@ -48,7 +48,7 @@ Every squad member of the team is added to the  teams team sheet of a team the u
 This app will also have a player rating system for the players in squads. Each player will start off with a base rating and depending on how they play during fixture their rating will either increase or decrease depending on their own personal stats
 
 
-##3. Specifications of program functionality
+## 3. Specifications of program functionality
 ///// PENDING A LOT
 
 ### 3.1. Login Screen 
