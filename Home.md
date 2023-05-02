@@ -177,9 +177,47 @@ The application will include in app instructions where user input is necessary. 
 
 Example: When the user is inputting a new player's name but they type an integer there will be text on screen telling the user to input a letter not an integer.
 
-
-
 // insert screenshot of the instructions on screen
+
+
+## 6. Specifications of permanent data storage
+//// PENDING 
+
+### 6.1 Users
+Username
+Password
+
+### 6.2 Create Login
+New Username
+New Password
+
+### 6.3 Players
+Name
+Surname
+Age
+Position
+Kit Number
+
+
+### 6.4 Team
+Name
+School
+Coach
+
+### 6.5 Game
+Teams that Played
+Team opponents score
+Location
+Date
+Players who scored
+Players who assisted
+Players who carded
+Per Player
+Goals
+Assists
+Red/Yellow Cards
+
+
 
 
 
