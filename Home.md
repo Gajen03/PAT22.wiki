@@ -1,6 +1,6 @@
 # IT PAT 
-## Specification Document
-## RHB KICK OFF
+Specification Document
+RHB KICK OFF
 
 ### 1.1. Problem summary
 
