@@ -1,8 +1,8 @@
-# IT PAT 
-Specification Document
-### RHB KICK OFF
+**# IT PAT **
+**Specification Document**
+**### RHB KICK OFF**
 
-## 1.1. Problem summary
+**## 1.1. Problem summary**
 
 
 
@@ -13,7 +13,7 @@ The purpose of RHB KICK OFF is to display all football match scores, football pl
 This application's target user group will be all students,teachers and coaches of Reddam House Ballito who have an interest or want to know more about RHB FC. Sometimes people can't come to football matches and still want to know what happened during them. This app is the perfect solution for that problem as not only does it give you match results it also gives you the stats along with it.The application will focus on teams at Reddam House Ballito.
 
 
-## 2. Motivation and Research
+**## 2. Motivation and Research**
 
 ### 2.1. Existing solution
 
@@ -48,7 +48,7 @@ Every squad member of the team is added to the  teams team sheet of a team the u
 This app will also have a player rating system for the players in squads. Each player will start off with a base rating and depending on how they play during fixture their rating will either increase or decrease depending on their own personal stats
 
 
-## 3. Specifications of program functionality
+**## 3. Specifications of program functionality**
 ///// PENDING A LOT
 
 ### 3.1. Login Screen 
@@ -115,7 +115,7 @@ Who Assisted the goals
 Who got carded
 
 
-## 4. Specifications of interface
+**## 4. Specifications of interface**
 ///// PENDING
 ### 4.1. Theme
 
@@ -160,7 +160,7 @@ Location(Used in the case of add a match result when the user wants to state the
 Position(Used in the case of adding a new player when selecting the position of said player )
 
 
-## 5. Specifications of help
+**## 5. Specifications of help**
 
 
 There will be pop up Help Screens throughout the App which will include what the user did incorrectly and what they must do to correct it.
@@ -180,7 +180,7 @@ Example: When the user is inputting a new player's name but they type an integer
 // insert screenshot of the instructions on screen
 
 
-## 6. Specifications of permanent data storage
+**## 6. Specifications of permanent data storage**
 //// PENDING 
 
 ### 6.1 Users
@@ -216,6 +216,32 @@ Per Player
 Goals
 Assists
 Red/Yellow Cards
+
+**## 7. Hardware and software requirements**
+
+### 7.1 Programmer Requirements
+
+## 7.1.1 Software
+Windows 11 Professional (and later versions) Operating System
+Java 15 or later versions
+Netbeans 12.5 or later versions
+Google Docs ∴ An internet connection is required
+MySQL Workbench 8.0 CE
+Java MySQL Connector (get the proper name)
+7.1.2 Hardware
+Processor: Intel ® CoreTM i7 – 3520M CPU @ 2.90GHz
+RAM: 8.00 GB
+Hard disk Space: Minimum 2 GB
+
+## 7.2 User Requirements
+### 7.2.1 Software
+Windows 7 Professional (and later versions) Operating System
+Java 15 or later versions
+Netbeans 12.5 or later versions
+### 7.2.2 Hardware
+Processor: 1.90GHz or faster
+RAM: minimum 4.00 GB
+Hard disk Space: Minimum 50 MB
 
 
 
