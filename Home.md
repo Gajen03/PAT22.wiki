@@ -2,7 +2,7 @@
 Specification Document
 ### RHB KICK OFF
 
-### 1.1. Problem summary
+## 1.1. Problem summary
 
 
 
@@ -11,4 +11,39 @@ The purpose of RHB KICK OFF is to display all football match scores, football pl
  This application will allow the user to input their own match statistics into the application such as, goals scored, who scored them and who was the victor. The user will also be allowed to manage players because with the school frequently changing their will be more students coming to our school and with that add other schools as opponents to face.This application will also allow users to view and manage the team sheets of the Reddam House football teams.You can also make your own teams and transfer players in and out of others. 
 
 This application's target user group will be all students,teachers and coaches of Reddam House Ballito who have an interest or want to know more about RHB FC. Sometimes people can't come to football matches and still want to know what happened during them. This app is the perfect solution for that problem as not only does it give you match results it also gives you the stats along with it.The application will focus on teams at Reddam House Ballito.
+
+
+## 2. Motivation and Research
+
+### 2.1. Existing solution
+
+There are many applications similar to my application that i have used as inspiration, examples:
+
+- [Premier League - Official App](https://www.premierleague.com/)
+- [Live Soccer TV](https://www.livesoccertv.com/)
+- [Sky Sports Football Center](https://www.skysports.com/mobile/apps/9653613/football-score-centre)
+-[The Sports](https://www.thesports.com/)
+
+*Reference links added to text*
+
+The [Premier League - Official App](https://www.premierleague.com/) has the function of viewing upcoming fixtures, match results,team sheets and players and their own stats. These are some of the many features that the app has but these were highlighted as they are similar functions which will be included in my application. I took inspiration from the player stats the Premier League app provides in that i will be including player goals,assists,cards and clean sheets in my app. When viewing results in the Premier League App you can see the date,location,teams that players score and a timeline of the match showing when a highlight occurs.
+
+References:
+
+www.thesports.com. (n.d.). TheSports - Football API, Best Sports API for Developers. [online] Available at: https://www.thesports.com//
+Premierleague.com. (2019). Premier League Football News, Fixtures, Scores & Results. [online] Available at: https://www.premierleague.com/.
+www.livesoccertv.com. (n.d.). Live Soccer TV - Online Streaming and TV Listings, Live Football Scores, Fixtures, Tables, Results, News, Pubs and Video Highlights. [online] Available at: https://www.livesoccertv.com/.
+‌SkySports. (2018). Football (Sky Sports). [online] Available at: https://www.skysports.com/football.
+
+
+
+### 2.2. How my project will differ from the current available programs
+
+
+This app is similar to the Premier League-Official App and FIFA.
+You can create teams and players, add match results and manage teams.
+
+Every squad member of the team is added to the  teams team sheet of a team the user can create in the app, however schools are ever changing therefore I created the option to add/delete players to the team .
+
+This app will also have a player rating system for the players in squads. Each player will start off with a base rating and depending on how they play during fixture their rating will either increase or decrease depending on their own personal stats
 
