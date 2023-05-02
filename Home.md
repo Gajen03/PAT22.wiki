@@ -47,3 +47,71 @@ Every squad member of the team is added to the  teams team sheet of a team the u
 
 This app will also have a player rating system for the players in squads. Each player will start off with a base rating and depending on how they play during fixture their rating will either increase or decrease depending on their own personal stats
 
+
+##3. Specifications of program functionality
+///// PENDING A LOT
+
+### 3.1. Login Screen 
+User must be able to login using a username and password
+User must be able to sign up by create a username and password
+
+### 3.2. Home Screen
+User will be given a short description of what the app is about which they can view
+The user can view the top goal scorers for boys and girls
+The user can view the latest fixture played by both the girls and boys teams on a frame
+
+### 3.3. Teams
+The user must be able to view the teams and players in them
+Including details: Name,Surname,Age,Position and Gender that the user can view
+Team Manager(Add/delete players from teams)
+The user must be able to create new Team
+Team Name
+School
+Coach
+	
+### 3.4. Stats 
+The user must be able to view the stats for a selected team:
+Team Coach
+Team Goals
+Wins
+Draws
+Losses
+Top Goal Scorer
+Top Assister
+
+### 3.5. Players
+The user must be able to Add/Delete Players including the following
+Name
+Surname
+Age
+Position
+Gender
+Ecah player will have a stat screen that is calculated that includes
+Goals
+Assists,
+red and yellow cards
+Position
+
+
+### 3.6. Match Results Screen
+The user must be able to view all the results from games played regarding the team selected
+Including:
+The names of both teams that played
+Goals scored by both teams
+Location of the match
+Who scored the goals
+Who Assisted the goals
+Who got carded
+
+### 3.7. Add Match Results Screen
+The user must be able to add a new match results which includes:
+The names of both teams that played
+Goals scored by both teams
+Location of the match
+Date of the match
+Opponent Goals
+Who scored the goals
+Who Assisted the goals
+Who got carded
+
+
