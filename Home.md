@@ -115,3 +115,49 @@ Who Assisted the goals
 Who got carded
 
 
+## 4. Specifications of interface
+///// PENDING
+### 4.1. Theme
+
+*hex codes are below colours*
+
+Colour Names:
+Black
+Yellow
+Gold
+Cobalt Blue
+Navy blue
+
+
+### 4.2. Font 
+
+
+CALIBRI   ⬇️
+
+Title
+Title
+Title
+Title
+Title
+
+
+
+
+
+### 4.3. UI Component
+/// PENDING A LOT
+
+### ### JTable
+Team Sheets(Used in cases where user is viewing the players in a team as it
+provides a practical way for the user to view all players in said team)
+
+### ### JList
+Players (Used In cases where the users is able to move a player from one   team to another and when selecting a player to view their stats or deleting the player)
+
+### ### JComboBox
+Teams(Used in cases where user selects a team they would like to view)
+Location(Used in the case of add a match result when the user wants to state the location of the match)
+Position(Used in the case of adding a new player when selecting the position of said player )
+
+
+
