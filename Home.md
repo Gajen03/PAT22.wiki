@@ -147,17 +147,39 @@ Title
 ### 4.3. UI Component
 /// PENDING A LOT
 
-### ### JTable
+### JTable
 Team Sheets(Used in cases where user is viewing the players in a team as it
 provides a practical way for the user to view all players in said team)
 
-### ### JList
+### JList
 Players (Used In cases where the users is able to move a player from one   team to another and when selecting a player to view their stats or deleting the player)
 
-### ### JComboBox
+### JComboBox
 Teams(Used in cases where user selects a team they would like to view)
 Location(Used in the case of add a match result when the user wants to state the location of the match)
 Position(Used in the case of adding a new player when selecting the position of said player )
+
+
+## 5. Specifications of help
+
+
+There will be pop up Help Screens throughout the App which will include what the user did incorrectly and what they must do to correct it.
+
+Example: When the user is inputting a new player's name but they type an integer the pop up will appear telling the user their input is incorrect.
+
+// insert screenshot of popup menu here
+
+There will be a brief help screen that will explain how to use the Application. This will include step-by-step instructions for inputs, explains the purpose of certain functions within the app and will include a few screenshots for what to expect to happen if you have done everything correctly.
+
+// insert screenshot of the help screen
+
+The application will include in app instructions where user input is necessary. This will help the user see the requirements of the input and follow them.
+
+Example: When the user is inputting a new player's name but they type an integer there will be text on screen telling the user to input a letter not an integer.
+
+
+
+// insert screenshot of the instructions on screen
 
 
 
